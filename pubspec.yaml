@@ -1,0 +1,26 @@
+name: pokedex_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.1.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # A seção 'assets:' deve ter 2 espaços
+  assets:
+    # O traço '-' deve ter 4 espaços (ou 2 a mais que 'assets:')
+    - assets/pokeball_png.png
+    - assets/pokemon-logo-logo-png-transparent-background.png
